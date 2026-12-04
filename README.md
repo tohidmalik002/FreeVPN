@@ -7,6 +7,8 @@ Built with **Electron + TypeScript**. No accounts, no tracking, no bundled ads.
 
 Made by [**@tohidmalik002**](https://github.com/tohidmalik002) · License: GPL-2.0 · Platform: Windows 10/11
 
+Also by me: [**Multi Claude Desktop**](https://github.com/tohidmalik002/multi-claude-desktop), to run several Claude accounts side by side on Windows.
+
 ---
 
 ## Table of contents
