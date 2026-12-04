@@ -1,7 +1,12 @@
 # 🛡️ FreeVPN
 
-A small **Windows desktop app** that lists free public [VPN Gate](https://www.vpngate.net/)
-relay servers worldwide and connects to them with one click, using **OpenVPN** under the hood.
+**A free VPN app for Windows 10 and 11.** Pick a country and connect in one click, or send only
+the apps you choose through the VPN (split tunneling). It uses the free public
+[VPN Gate](https://www.vpngate.net/) servers, with **OpenVPN** under the hood.
+
+**[Download FreeVPN for Windows](https://github.com/tohidmalik002/FreeVPN/releases/latest)** · [How to install](#install) · [Read the privacy warning first](#%EF%B8%8F-privacy-warning)
+
+![FreeVPN on Windows, connected to a free VPN server in Japan, with a list of servers by country, ping and speed](docs/screenshot.png)
 
 Built with **Electron + TypeScript**. No accounts, no tracking, no bundled ads.
 
@@ -15,8 +20,8 @@ Also by me: [**Multi Claude Desktop**](https://github.com/tohidmalik002/multi-cl
 
 - [What it is](#what-it-is)
 - [Features](#features)
-- [Screenshots](#screenshots)
-- [Privacy warning](#-privacy-warning)
+- [Tray icon](#tray-icon)
+- [Privacy warning](#%EF%B8%8F-privacy-warning)
 - [Install](#install)
 - [Run from source](#run-from-source)
 - [Development](#development)
@@ -56,9 +61,7 @@ Connect's profiles.
 | **Admin-aware** | Detects missing OpenVPN / missing admin rights and shows in-app fix buttons. |
 | **Installer** | NSIS installer that self-elevates and creates shortcuts. |
 
-## Screenshots
-
-> _(Add a screenshot of the running app here — `docs/screenshot.png`.)_
+## Tray icon
 
 The tray icon reflects state at a glance:
 
